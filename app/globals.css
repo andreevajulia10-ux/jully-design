@@ -103,6 +103,7 @@ img { display: block; max-width: 100%; }
 .project-card-third { top: 80px; z-index: 3; }
 .project-card-fourth { top: 104px; z-index: 4; }
 .project-card-fifth { top: 128px; z-index: 5; }
+.project-card-sixth { top: 152px; z-index: 6; }
 .project-card-external { cursor: pointer; }
 .project-card-external:focus-visible { outline: 3px solid var(--accent); outline-offset: 6px; }
 .project-copy { display: flex; flex-direction: column; justify-content: space-between; padding: 48px 32px 32px; color: var(--card-ink); }
@@ -120,6 +121,7 @@ img { display: block; max-width: 100%; }
 .project-media-morrow { padding: 0; background: #2b160c; }
 .project-cover-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .project-cover-linka { object-position: center; }
+.project-cover-vasilina { object-position: 96% 100%; }
 .project-cover-open { object-position: 50% 43%; }
 .project-cover-morrow { object-position: center; }
 .project-card-external:hover .project-card-cta { background: #e22897; color: #fff; }
