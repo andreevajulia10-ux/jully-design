@@ -1024,6 +1024,36 @@ export default function Home() {
             />
           </div>
         </a>
+        <a
+          className="project-card project-card-sixth project-card-external"
+          href="https://vasilinkino.ru/#portfolio"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Открыть сайт проекта ВАСИЛИНА в новой вкладке"
+        >
+          <div className="project-copy">
+            <div><h2>ВАСИЛИНА</h2><div className="tag-row"><Tag>Website</Tag><Tag>UX/UI</Tag><Tag>Портфолио</Tag></div></div>
+            <div>
+              <p>Сайт видеографа Василины из Сургута. Здесь можно посмотреть свадебные фильмы, рекламу и репортажи с мероприятий, выбрать услугу и заказать съёмку.</p>
+              <span className="pill-button project-card-cta" aria-hidden="true">
+                <span className="pill-label">Открыть сайт</span>
+                <span className="pill-icon">
+                  <img className="pill-arrow pill-arrow-default" src="/assets/button-arrow.png" alt="" />
+                  <img className="pill-arrow pill-arrow-hover" src="/assets/button-arrow-hover.png" alt="" />
+                </span>
+              </span>
+            </div>
+          </div>
+          <div className="project-media project-media-open">
+            <img
+              className="project-cover-image project-cover-vasilina"
+              src="https://vasilinkino.ru/assets/hero-panorama.webp"
+              alt="Василина с камерой у арочного моста в Сургуте на закате"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </a>
       </section>
 
       <a className="archive-marquee" href="/archives" aria-label="Перейти в архив работ">
