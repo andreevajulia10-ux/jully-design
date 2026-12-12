@@ -368,6 +368,7 @@ img { display: block; max-width: 100%; }
   .project-card-third { top: 64px; }
   .project-card-fourth { top: 84px; }
   .project-card-fifth { top: 104px; }
+  .project-card-sixth { top: 124px; }
   .testimonials-inner { width: calc(100% - 32px); padding-inline: 0; }
   .testimonial-detail-top { gap: 40px; }
   .testimonial-detail-bottom { gap: 24px; }
@@ -417,6 +418,7 @@ img { display: block; max-width: 100%; }
   .project-card-third { top: 36px; }
   .project-card-fourth { top: 48px; }
   .project-card-fifth { top: 60px; }
+  .project-card-sixth { top: 72px; }
   .project-copy { grid-column: 1; grid-row: 1; min-width: 0; padding: 14px 10px 10px; }
   .project-copy h2 { overflow-wrap: anywhere; }
   .project-copy p { margin-bottom: 14px; overflow-wrap: anywhere; font-size: clamp(10px, 2.9vw, 12px); line-height: 1.25; }
