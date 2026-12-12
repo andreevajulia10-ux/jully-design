@@ -1029,10 +1029,10 @@ export default function Home() {
           href="https://vasilinkino.ru/#portfolio"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Открыть сайт проекта ВАСИЛИНА в новой вкладке"
+          aria-label="Открыть сайт проекта VIDEOGRAPHER в новой вкладке"
         >
           <div className="project-copy">
-            <div><h2>ВАСИЛИНА</h2><div className="tag-row"><Tag>Website</Tag><Tag>UX/UI</Tag><Tag>Портфолио</Tag></div></div>
+            <div><h2>VIDEOGRAPHER</h2><div className="tag-row"><Tag>Website</Tag><Tag>UX/UI</Tag><Tag>Портфолио</Tag></div></div>
             <div>
               <p>Сайт видеографа Василины из Сургута. Здесь можно посмотреть свадебные фильмы, рекламу и репортажи с мероприятий, выбрать услугу и заказать съёмку.</p>
               <span className="pill-button project-card-cta" aria-hidden="true">
